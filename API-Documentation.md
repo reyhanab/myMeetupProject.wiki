@@ -3,7 +3,7 @@
 ## Database Schema Design
 
 
-![myMeetupProject(1)](https://user-images.githubusercontent.com/89610662/182936649-8af7d21e-e7f2-4584-a930-a5a4b477efcb.png)
+![myMeetupProject (1)](https://user-images.githubusercontent.com/89610662/182959890-b8ae0647-bcb6-495b-bb00-ef213c603ffd.png)
 
 
 ## API Documentation
