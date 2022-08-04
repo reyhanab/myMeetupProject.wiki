@@ -2,7 +2,8 @@
 
 ## Database Schema Design
 
-![Database Schema](‪C:\Users\reyhaneh.abdollahi\Downloads\myMeetupProject (1).png)
+
+![myMeetupProject(1)](https://user-images.githubusercontent.com/89610662/182936649-8af7d21e-e7f2-4584-a930-a5a4b477efcb.png)
 
 
 ## API Documentation
