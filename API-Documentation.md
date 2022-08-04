@@ -2,7 +2,7 @@
 
 ## Database Schema Design
 
-`<insert database schema design here>`
+![Database Schema](‪C:\Users\reyhaneh.abdollahi\Downloads\myMeetupProject (1).png)
 
 
 ## API Documentation
