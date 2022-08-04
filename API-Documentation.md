@@ -52,7 +52,7 @@ Returns the information about the current user that is logged in.
 * Require Authentication: true
 * Request
   * Method: GET
-  * URL: /user/:userId
+  * URL: /users/:userId
   * Body: none
 
 * Successful Response
@@ -78,7 +78,7 @@ information.
 * Require Authentication: false
 * Request
   * Method: POST
-  * URL: /user/login
+  * URL: /users/login
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -144,7 +144,7 @@ user's information.
 * Require Authentication: false
 * Request
   * Method: POST
-  * URL: /user/signup
+  * URL: /users/signup
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -254,7 +254,7 @@ Returns all the groups.
 * Require Authentication: true
 * Request
   * Method: GET
-  * URL: /:userId/groups
+  * URL: /users/:userId/groups
   * Body: none
 
 * Successful Response
@@ -425,7 +425,7 @@ Create and return a new image for a group specified by id.
 * Require proper authorization: Current User must be the organizer for the group
 * Request
   * Method: POST
-  * URL: /groups/:groupId
+  * URL: /groups/:groupId/addImage
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -550,7 +550,7 @@ Deletes an existing group.
 * Require proper authorization: Group must belong to the current user
 * Request
   * Method: DELETE
-  * URL: /groups/:groupId/delete
+  * URL: /groups/:groupId
   * Body: none
 
 * Successful Response
@@ -1081,7 +1081,7 @@ Create and return a new image for an event specified by id.
 * Require proper authorization: Current User must be an attendee of the event
 * Request
   * Method: POST
-  * URL: /events/:eventId
+  * URL: /events/:eventId/addImage
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -1225,7 +1225,7 @@ Delete an event specified by its id
   the group with a status of "co-host"
 * Request
   * Method: DELETE
-  * URL: /events/:eventId/delete
+  * URL: /events/:eventId
   * Body: none
 
 * Successful Response
@@ -1519,7 +1519,7 @@ Delete a membership to a group specified by id.
   the user whose membership is being deleted
 * Request
   * Method: DELETE
-  * URL: /groups/:groupId/members
+  * URL: /members/:memberId
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -1902,7 +1902,7 @@ Delete an existing image.
 * Require proper authorization: Image must belong to the current user
 * Request
   * Method: DELETE
-  * URL: /images/delete
+  * URL: /images
   * Body: none
 
 * Successful Response
@@ -1937,8 +1937,8 @@ Return events filtered by query parameters.
 
 * Require Authentication: false
 * Request
-  * Method: ?
-  * URL: ?
+  * Method: GET
+  * URL: /events
   * Query Parameters
     * page: integer, minimum: 0, maximum: 10, default: 0
     * size: integer, minimum: 0, maximum: 20, default: 20
