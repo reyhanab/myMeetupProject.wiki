@@ -3,6 +3,7 @@
 ## Database Schema Design
 
 `<insert database schema design here>`
+![](Documents:/myMeetupProject.png)
 
 ## API Documentation
 
