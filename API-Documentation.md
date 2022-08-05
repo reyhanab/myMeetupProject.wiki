@@ -2,8 +2,7 @@
 
 ## Database Schema Design
 
-
-![myMeetupProject (1)](https://user-images.githubusercontent.com/89610662/182959890-b8ae0647-bcb6-495b-bb00-ef213c603ffd.png)
+![myMeetupProject (2)](https://user-images.githubusercontent.com/89610662/182977548-ee16e3f8-6250-4689-b7f3-78b9bd25d181.png)
 
 
 ## API Documentation
@@ -1689,7 +1688,7 @@ Request attendance for an event specified by id.
 * Require Authorization: Current User must be a member of the group
 * Request
   * Method: POST
-  * URL: /events/:eventId/attendees
+  * URL: /api/events/:eventId/attendees
   * Headers:
     * Content-Type: application/json
   * Body: none
@@ -1832,7 +1831,7 @@ Delete an attendance to an event specified by id.
   the user whose attendance is being deleted
 * Request
   * Method: DELETE
-  * URL: /events/:eventId/attendees
+  * URL: /api/events/:eventId/attendees
   * Headers:
     * Content-Type: application/json
   * Body:
